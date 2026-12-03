@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Aldrin Tarson Aloor</h1>
 <h3 align="center">An Electronics and Communication Engineering student exploring the world of VLSI, embedded systems, and software development, driven by curiosity to learn, build, and turn ideas into reality.</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=aldrintarson-lgtm" alt="aldrintarson-lgtm" /></a> </p>
+
 
 - 🔭 I’m currently working on **CMOS VLSI design, embedded systems projects, DSP applications, and exploring software development.**
 
